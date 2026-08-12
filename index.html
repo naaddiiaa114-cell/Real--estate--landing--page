@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian Estates | Find Your Place on the Map</title>
+<meta name="description" content="Meridian Estates — modern real estate agency helping you buy, sell, and manage properties with confidence.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#home" class="logo">
+      <i class="fa-solid fa-location-dot logo__icon"></i>
+      <span>Meridian <em>Estates</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn--primary nav-cta">Book a Consultation</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1600&q=80" alt="Modern luxury home exterior at dusk">
+    <div class="hero__overlay"></div>
+  </div>
+
+  <svg class="hero__meridian" viewBox="0 0 800 800" aria-hidden="true">
+    <circle cx="400" cy="400" r="300" fill="none" stroke="currentColor" stroke-width="1"/>
+    <circle cx="400" cy="400" r="220" fill="none" stroke="currentColor" stroke-width="1"/>
+    <line x1="400" y1="100" x2="400" y2="700" stroke="currentColor" stroke-width="1"/>
+    <line x1="100" y1="400" x2="700" y2="400" stroke="currentColor" stroke-width="1"/>
+  </svg>
+
+  <div class="container hero__content">
+    <p class="eyebrow eyebrow--light"><i class="fa-solid fa-compass"></i> Real estate, precisely navigated</p>
+    <h1>Every good address<br>starts with a <em>direction</em>.</h1>
+    <p class="hero__sub">Meridian Estates helps you buy, sell, and manage property with the clarity of a well-drawn map. Local expertise, honest guidance, no wrong turns.</p>
+
+    <form class="search-bar" id="searchForm">
+      <div class="search-bar__field">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="City, neighborhood, or address" aria-label="Location">
+      </div>
+      <div class="search-bar__field search-bar__field--select">
+        <i class="fa-solid fa-building"></i>
+        <select aria-label="Property type">
+          <option>Any property type</option>
+          <option>Apartment</option>
+          <option>House</option>
+          <option>Villa</option>
+          <option>Commercial</option>
+        </select>
+      </div>
+      <div class="search-bar__field search-bar__field--select">
+        <i class="fa-solid fa-sack-dollar"></i>
+        <select aria-label="Budget">
+          <option>Any budget</option>
+          <option>Under $200k</option>
+          <option>$200k – $500k</option>
+          <option>$500k – $1M</option>
+          <option>$1M+</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn--gold">Search Properties</button>
+    </form>
+
+    <div class="hero__stats">
+      <div><span>12+</span>Years guiding buyers</div>
+      <div><span>860+</span>Properties placed</div>
+      <div><span>98%</span>Client satisfaction</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED PROPERTIES ===== -->
+<section class="section" id="properties">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">— Featured Listings</p>
+      <h2>Places worth putting a pin in</h2>
+      <p class="section__lead">A hand-picked selection of homes currently open for viewing.</p>
+    </div>
+
+    <div class="property-grid">
+
+      <article class="property-card">
+        <div class="property-card__img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Contemporary two-storey house with large windows">
+          <span class="tag">For Sale</span>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">$485,000</div>
+          <h3>Willowbrook Modern House</h3>
+          <p class="property-card__loc"><i class="fa-solid fa-location-dot"></i> Maple Street, Cedar Falls</p>
+          <ul class="property-card__meta">
+            <li><i class="fa-solid fa-bed"></i> 4 Beds</li>
+            <li><i class="fa-solid fa-bath"></i> 3 Baths</li>
+            <li><i class="fa-solid fa-ruler-combined"></i> 2,400 sqft</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--block">View Details</a>
+        </div>
+      </article>
+
+      <article class="property-card">
+        <div class="property-card__img">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" alt="Bright modern apartment interior">
+          <span class="tag">For Rent</span>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">$1,850<span>/mo</span></div>
+          <h3>Harborline Apartment 4B</h3>
+          <p class="property-card__loc"><i class="fa-solid fa-location-dot"></i> Dockside Ave, Port Ellis</p>
+          <ul class="property-card__meta">
+            <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+            <li><i class="fa-solid fa-bath"></i> 2 Baths</li>
+            <li><i class="fa-solid fa-ruler-combined"></i> 1,150 sqft</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--block">View Details</a>
+        </div>
+      </article>
+
+      <article class="property-card">
+        <div class="property-card__img">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Luxury villa with pool">
+          <span class="tag">For Sale</span>
+        </div>
+        <div class="property-card__body">
+          <div class="property-card__price">$1,240,000</div>
+          <h3>Sundale Hill Villa</h3>
+          <p class="property-card__loc"><i class="fa-solid fa-location-dot"></i> Ridgeview Road, Sundale</p>
+          <ul class="property-card__meta">
+            <li><i class="fa-solid fa-bed"></i> 5 Beds</li>
+            <li><i class="fa-solid fa-bath"></i> 4 Baths</li>
+            <li><i class="fa-solid fa-ruler-combined"></i> 4,100 sqft</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--block">View Details</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section section--split" id="about">
+  <div class="container about__grid">
+    <div class="about__media">
+      <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Real estate agent shaking hands with a client">
+      <div class="about__badge">
+        <strong>12+</strong>
+        <span>Years of trusted service</span>
+      </div>
+    </div>
+    <div class="about__content">
+      <p class="eyebrow">— About Meridian Estates</p>
+      <h2>We read the map, so you don't get lost in the paperwork.</h2>
+      <p>Founded in 2013, Meridian Estates started as a two-person office with one promise: give people straight answers about property. Today we're a full-service agency, but the promise hasn't changed.</p>
+      <p>From first-time buyers to seasoned investors, our agents combine local market knowledge with a genuinely calm, no-pressure process — because a home shouldn't come with a headache.</p>
+      <div class="about__achievements">
+        <div><i class="fa-solid fa-house-circle-check"></i><div><strong>860+</strong><span>Properties closed</span></div></div>
+        <div><i class="fa-solid fa-users"></i><div><strong>40</strong><span>Agents nationwide</span></div></div>
+        <div><i class="fa-solid fa-award"></i><div><strong>15</strong><span>Industry awards</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section section--tinted" id="services">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">— What We Do</p>
+      <h2>Services built around the whole journey</h2>
+      <p class="section__lead">Whichever direction you're heading — buying, selling, or managing — we've mapped the route.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-card__icon"><i class="fa-solid fa-key"></i></div>
+        <h3>Property Buying</h3>
+        <p>We shortlist homes that actually fit your budget and lifestyle, then handle the negotiation.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon"><i class="fa-solid fa-house-flag"></i></div>
+        <h3>Property Selling</h3>
+        <p>From pricing strategy to staging and listing, we get your property in front of serious buyers fast.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon"><i class="fa-solid fa-gears"></i></div>
+        <h3>Property Management</h3>
+        <p>Tenant screening, maintenance, and rent collection — we manage it so you don't have to.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon"><i class="fa-solid fa-comments"></i></div>
+        <h3>Real Estate Consultation</h3>
+        <p>Not sure where to start? Book a session and get honest, market-backed advice first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROPERTY CATEGORIES ===== -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">— Browse by Category</p>
+      <h2>Find the shape of home you're after</h2>
+    </div>
+
+    <div class="category-grid">
+      <a href="#properties" class="category-card">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" alt="Apartment building">
+        <div class="category-card__overlay">
+          <i class="fa-solid fa-building"></i>
+          <h3>Apartments</h3>
+          <span>210 listings</span>
+        </div>
+      </a>
+      <a href="#properties" class="category-card">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=80" alt="Family house">
+        <div class="category-card__overlay">
+          <i class="fa-solid fa-house"></i>
+          <h3>Houses</h3>
+          <span>340 listings</span>
+        </div>
+      </a>
+      <a href="#properties" class="category-card">
+        <img src="https://images.unsplash.com/photo-1613977257592-4a9a32f9734e?auto=format&fit=crop&w=600&q=80" alt="Villa with pool">
+        <div class="category-card__overlay">
+          <i class="fa-solid fa-hot-tub-person"></i>
+          <h3>Villas</h3>
+          <span>96 listings</span>
+        </div>
+      </a>
+      <a href="#properties" class="category-card">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Commercial office building">
+        <div class="category-card__overlay">
+          <i class="fa-solid fa-building-columns"></i>
+          <h3>Commercial</h3>
+          <span>58 listings</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="section section--dark" id="why-us">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow eyebrow--light">— Why Choose Us</p>
+      <h2>Four reasons clients don't go elsewhere</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Trusted Services</h3>
+        <p>Every listing is verified and every contract reviewed before it reaches you.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-user-tie"></i>
+        <h3>Professional Agents</h3>
+        <p>Licensed, local, and genuinely invested in finding you the right fit — not the fastest sale.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-gem"></i>
+        <h3>Quality Properties</h3>
+        <p>We turn down more listings than we accept. If it's on our site, it's worth seeing.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Customer Support</h3>
+        <p>Real people answer the phone, seven days a week, from first call to closing day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">— Client Stories</p>
+      <h2>What it's like to work with us</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <i class="fa-solid fa-quote-left testimonial-card__quote"></i>
+        <p>Meridian found us a house in three weeks after two other agencies had us searching for months. They actually listened to what we needed.</p>
+        <div class="testimonial-card__author">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sara Whitfield">
+          <div>
+            <strong>Sara Whitfield</strong>
+            <span>First-time buyer</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <i class="fa-solid fa-quote-left testimonial-card__quote"></i>
+        <p>Sold our apartment above asking price within ten days. The pricing strategy alone was worth calling them for.</p>
+        <div class="testimonial-card__author">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel Cho">
+          <div>
+            <strong>Daniel Cho</strong>
+            <span>Property seller</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <i class="fa-solid fa-quote-left testimonial-card__quote"></i>
+        <p>Their property management team handles three of my rental units. Rent's on time, tenants are vetted, and I barely think about it.</p>
+        <div class="testimonial-card__author">
+          <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Priya Nair">
+          <div>
+            <strong>Priya Nair</strong>
+            <span>Property investor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section--tinted" id="contact">
+  <div class="container contact__grid">
+    <div class="contact__info">
+      <p class="eyebrow">— Get In Touch</p>
+      <h2>Let's find your next address</h2>
+      <p class="section__lead">Tell us what you're looking for, or drop by the office. Either way, we'll reply within one business day.</p>
+
+      <ul class="contact__list">
+        <li><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><span>+1 (555) 204-8890</span></div></li>
+        <li><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><span>hello@meridianestates.com</span></div></li>
+        <li><i class="fa-solid fa-location-dot"></i><div><strong>Office</strong><span>128 Harbor View Road, Port Ellis</span></div></li>
+      </ul>
+
+      <div class="contact__social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <form class="contact__form" id="contactForm">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="Your name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@email.com" required>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="+1 (555) 000-0000">
+      </div>
+      <div class="form-field">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Tell us what you're looking for..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn--gold btn--block">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#home" class="logo logo--footer">
+        <i class="fa-solid fa-location-dot logo__icon"></i>
+        <span>Meridian <em>Estates</em></span>
+      </a>
+      <p>Real estate, precisely navigated. Helping people buy, sell, and manage property since 2013.</p>
+      <div class="contact__social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Services</h4>
+      <a href="#services">Property Buying</a>
+      <a href="#services">Property Selling</a>
+      <a href="#services">Property Management</a>
+      <a href="#services">Consultation</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="tel:+15552048890"><i class="fa-solid fa-phone"></i> +1 (555) 204-8890</a>
+      <a href="mailto:hello@meridianestates.com"><i class="fa-solid fa-envelope"></i> hello@meridianestates.com</a>
+      <a href="#"><i class="fa-solid fa-location-dot"></i> 128 Harbor View Rd, Port Ellis</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Meridian Estates. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+<script src="script.js"></script>
+</body>
+</html>
